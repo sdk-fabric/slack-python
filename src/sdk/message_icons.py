@@ -11,6 +11,6 @@ from typing import Any, Dict, Generic, List, Optional, TypeVar, Annotated, Union
 # Icon overrides used when a message was posted with a custom icon.
 class MessageIcons(BaseModel):
     emoji: Optional[str] = Field(default=None, alias="emoji")
-    image___: Optional[str] = Field(default=None, alias="image_64")
+    image_64: Optional[str] = Field(default=None, alias="image_64")
 
 

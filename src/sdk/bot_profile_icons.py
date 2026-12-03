@@ -10,8 +10,8 @@ from typing import Any, Dict, Generic, List, Optional, TypeVar, Annotated, Union
 
 # Icon image URLs of a bot profile in different sizes.
 class BotProfileIcons(BaseModel):
-    image___: Optional[str] = Field(default=None, alias="image_36")
-    image___: Optional[str] = Field(default=None, alias="image_48")
-    image___: Optional[str] = Field(default=None, alias="image_72")
+    image_36: Optional[str] = Field(default=None, alias="image_36")
+    image_48: Optional[str] = Field(default=None, alias="image_48")
+    image_72: Optional[str] = Field(default=None, alias="image_72")
 
 
